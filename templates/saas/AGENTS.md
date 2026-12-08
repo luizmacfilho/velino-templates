@@ -11,8 +11,9 @@ Leia as skills deste projeto — elas têm as regras que não podem ser quebrada
 - `.agents/skills/velino-prototype/SKILL.md` — convenções do Velino
   (`data-proto-view`, `data-testid` estáveis, `<dialog>`, abas ARIA,
   navegação por estado), fluxo de trabalho e como publicar.
-- `.agents/skills/velino-design-system/SKILL.md` — marca em camadas (tokens →
-  primitivos → telas) e como mapear um design system existente.
+- `.agents/skills/velino-design-system/SKILL.md` — trazer marca ou design
+  system a partir de documentação ou de código (os tokens nascem com as
+  cores do Velino; os primitivos são só fallback).
 
 (As mesmas skills estão em `.claude/skills/` para o Claude Code. Ao editar
 uma, atualize a cópia.)

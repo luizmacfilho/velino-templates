@@ -23,10 +23,11 @@ convenções do Velino enquanto constrói.
 - **Primitivos** em `src/components/ui/`: botão, campos, cartão, selo,
   avatar, modal com `<dialog>`, abas com ARIA e estado vazio — todos sobre
   tokens.
-- **Tokens de marca** em `src/styles.css`: trocar cor, fonte e raio muda o
-  produto inteiro sem tocar nas telas.
+- **Tokens** em `src/styles.css` com as cores do Velino de partida: trocar
+  cor, fonte e raio muda o produto inteiro sem tocar nas telas.
 - **Skills** para a IA: `velino-prototype` (convenções e publicação) e
-  `velino-design-system` (aplicar marca ou mapear um DS existente).
+  `velino-design-system` (trazer marca ou DS a partir de documentação ou
+  de código; os primitivos são só fallback).
 
 ## Publicar no Velino
 
@@ -52,8 +53,9 @@ scripts/package.mjs  gera o zip de publicação
 
 ## Adaptar para o seu produto
 
-1. Troque a marca: valores no `:root` de `src/styles.css`, nome e símbolo na
-   sidebar do `App` e `<title>` no `index.html`. (Skill `velino-design-system`.)
+1. Traga a sua marca ou design system (docs, Figma, pacote npm ou pasta de
+   componentes) com a skill `velino-design-system`. Sem material, troque só
+   os tokens e o nome na sidebar.
 2. Substitua as telas de exemplo pelas do seu produto, mantendo uma raiz
    `data-proto-view` por tela e `data-testid` nos elementos interativos.
    (Skill `velino-prototype`.)

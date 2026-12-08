@@ -35,8 +35,8 @@ vai construir.
 - Comentários do Velino ancorados de forma estável entre uma versão e outra
   (`data-proto-view` por tela, `data-testid` nos elementos interativos,
   `<dialog>` nativo e abas com ARIA).
-- Design system em camadas: tokens de marca → primitivos → telas. Aplicar
-  uma marca ou mapear um design system existente é trocar tokens, não
-  reescrever telas.
+- Tokens de partida com as cores do Velino; skill para trazer a marca ou o
+  design system da pessoa a partir de documentação ou de código (primitivos
+  são só fallback).
 - Telas de exemplo reais e removíveis, para a IA partir de padrões prontos
   em vez de uma página em branco.
